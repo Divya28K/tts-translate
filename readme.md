@@ -2,7 +2,7 @@
 
 JavaScript web app that does text-to-speech and language translation using the Web Speech API and Google Translate.
 
-<img src="./public/assets/screen.png" width="400" />
+
 
 ## Usage
 
